@@ -1,0 +1,4 @@
+Model,CV F1 (train),Accuracy,Precision,Recall,F1
+Logistic Regression,0.8124,0.86,0.8472,0.7821,0.8133
+Random Forest,0.9984,0.995,1.0,0.9872,0.9935
+KNN,0.7976,0.86,0.8049,0.8462,0.825

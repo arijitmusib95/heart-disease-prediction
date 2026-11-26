@@ -1,0 +1,22 @@
+{
+  "best_model": "Random Forest",
+  "numeric": [
+    "Age",
+    "Cholesterol",
+    "Blood Pressure",
+    "Heart Rate",
+    "Exercise Hours",
+    "Stress Level",
+    "Blood Sugar"
+  ],
+  "categorical": [
+    "Gender",
+    "Smoking",
+    "Alcohol Intake",
+    "Family History",
+    "Diabetes",
+    "Obesity",
+    "Exercise Induced Angina",
+    "Chest Pain Type"
+  ]
+}
